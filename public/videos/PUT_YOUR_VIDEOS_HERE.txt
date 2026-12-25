@@ -1,0 +1,9 @@
+PLACE YOUR TWO VIDEO FILES IN THIS FOLDER:
+
+1. video1.mp4  -> Plays right after clicking the "Open" button.
+2. video2.mp4  -> Plays right after clicking the "Accept the Apology" button.
+
+Important:
+- Make sure the file names are exact: video1.mp4 and video2.mp4
+- If your videos have a different name or format (like .mov or .webm),
+  either rename them to .mp4 or update the path in src/App.jsx.
